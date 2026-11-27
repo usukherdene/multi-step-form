@@ -48,12 +48,12 @@ export const ImageUpload = ({ value, disabled = false, onChange, onBlur, ...butt
           type="button"
           className="rounded-[9px] border-[#d8c1f459] bg-[#110c1861]! focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#bd8aff] flex w-full cursor-pointer disabled:cursor-wait flex-col items-center border border-dashed px-4 py-6 text-center hover:border-[#c5a6ff] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c5a6ff]"
         >
-          <span className="grid mb-3 rounded-full size-9 place-items-center bg-[#c5a6ff]/10 text-[#c5a6ff]">
+          <span className="grid mb-3 rounded-full size-9 place-items-center bg-[#c5a6ff]/10 text-[#d9a2b5]">
             <UploadCloud className="shrink-0" size={18} />
           </span>
 
           <span className="text-xs">
-            <strong className="font-semibold text-[#c5a6ff]">Choose a photo</strong>
+            <strong className="font-semibold text-[#d9a2b5]">Choose a photo</strong>
           </span>
         </button>
       )}

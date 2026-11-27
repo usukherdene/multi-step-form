@@ -5,13 +5,42 @@ import { LaserFooter } from "@/components/LaserFooter";
 import SplashCursor from "@/components/animated/SplashCursor";
 import GlassSurface from "@/components/animated/GlassSurface";
 import { RegisterForm } from "@/components/register/form/RegisterForm";
+import NeonGlyphs from "@/components/animated/NeonGlyphs";
+
 
 const headline = "Every great story\nbegins with a name.\nLet this be the start\nof yours.";
 
 const Home = () => {
   return (
     <div className="isolate mx-auto flex min-h-dvh w-full max-w-[86rem] flex-col px-4 sm:px-6 md:px-8 lg:px-12 xl:px-16">
-      <SplashCursor colors={["#9955ff", "#ce96ff", "#7b72ff"]} rainbow={false} quality="low" glow={0.35} intro={false} zIndex={-1} style={{ opacity: 0.8 }} />
+      <div style={{ width: '100vw', height: '100vh', position: 'absolute' }} className="inset-0">
+      <NeonGlyphs
+              colors={["#bf2727","#e85fd6","#d7443f","#e30eb4","#ffffff"]}
+                cellSize={16}
+                depth={12}
+                tilt={25}
+                turn={0}
+                perspective={60}
+                sway={0.5}
+                density={0.1}
+                speed={0.15}
+                trails={0.25}
+                glow={0.75}
+                scramble={0.5}
+                fade={0.75}
+                aberration={0.5}
+                mouseInteraction
+                burstOnClick
+                characters="ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#$%&*+=<>?!"
+                rotation={0}
+                flicker={0.5}
+                brightness={0.5}
+                variation={0}
+                opacity={1}
+                intro
+                lightMode={false} dpr={undefined}/>
+      </div>
+      <SplashCursor colors={["#d3a5d3", "#d3a5d3", "#d3a5d3"]} rainbow={false} quality="low" glow={0.35} intro={false} zIndex={-1} style={{ opacity: 0.8 }} />
       <header className="relative z-1 flex items-center border-b border-[#cab0ef24] py-2 lg:py-4">
         <Link href="/" className="flex items-center gap-2 text-2xl font-bold tracking-tight">
           <span className="grid text-[#211030] bg-[#c5a6ff] rounded-xl size-8 place-items-center">
