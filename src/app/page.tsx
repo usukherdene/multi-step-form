@@ -1,15 +1,14 @@
 import Link from "next/link";
 import Image from "next/image";
+import { RegisterForm } from "@/components/register/form/RegisterForm";
+import { Footer } from "@/components/Footer";
+import NeonGlyphs from "@/components/animated/NeonGlyphs";
 import TechText from "@/components/animated/TechText";
-import { LaserFooter } from "@/components/LaserFooter";
 import SplashCursor from "@/components/animated/SplashCursor";
 import GlassSurface from "@/components/animated/GlassSurface";
-import { RegisterForm } from "@/components/register/form/RegisterForm";
-import NeonGlyphs from "@/components/animated/NeonGlyphs";
-
 
 const headline = "Every great story\nbegins with a name.\nLet this be the start\nof yours.";
-
+ 
 const Home = () => {
   return (
     <div className="isolate mx-auto flex min-h-dvh w-full max-w-[86rem] flex-col px-4 sm:px-6 md:px-8 lg:px-12 xl:px-16">
@@ -79,7 +78,7 @@ const Home = () => {
         </div>
       </main>
 
-      <LaserFooter year={new Date().getFullYear()} />
+      <Footer year={new Date().getFullYear()} />
     </div>
   );
 };

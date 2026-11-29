@@ -1,10 +1,9 @@
 "use client";
 
 import { useRef } from "react";
-import Image from "next/image";
-import Galaxy from "@/components/animated/Galaxy";
+import Image from "next/image"
 
-export const LaserFooter = ({ year }: { year: number }) => {
+export const Footer = ({ year }: { year: number }) => {
   const footer = useRef<HTMLElement>(null);
 
   return (
